@@ -1,4 +1,4 @@
-MODE Handyman — Version 2.3.4
+MODE Handyman — Version 2.3.5
 
 Private, Offline-First Business Management, Construction Tools, Fleet Management, Employee Administration, Payroll, Estimating & Invoicing
 
@@ -8,21 +8,21 @@ Developed by Maclean Of Duart Enterprises Corp
 - GitHub: https://github.com/Maclean-Of-Duart-Enterprises/MODE-Handyman
 - Releases: https://github.com/Maclean-Of-Duart-Enterprises/MODE-Handyman/releases
 - License: GNU Affero General Public License v3.0
-- Platform: Android
-- Current version: 2.3.4
-- Version code: 61
+- Platform: Android, Ubuntu, Debian, (Windows still under testing 
+- Current version: 2.3.5
+- Version code: 62
 
 ---
 
 1. Application Overview
 
-MODE Handyman is a native, offline-first Android business-management application designed for independent contractors, handymen, construction professionals, tradespeople, technicians, service providers, small businesses, employers and business owners.
+MODE Handyman is a native, offline-first business-management application designed for independent contractors, handymen, construction professionals, tradespeople, technicians, service providers, small businesses, employers and business owners.
 
 The application combines business administration, customer management, job management, estimating, quotations, invoicing, payment tracking, employee administration, payroll, scheduling, fleet management, tool inventory, construction calculators, financial reporting and document generation into a single locally operated application.
 
 MODE Handyman is designed to provide businesses with substantial operational flexibility without requiring mandatory cloud accounts, subscription-based infrastructure, proprietary business-management servers or continuous internet connectivity.
 
-Business information is stored locally on the user's Android device. Users maintain control over their records, generated documents, backups, customer information, employee information and business configurations.
+Business information is stored locally on the user's device. Users maintain control over their records, generated documents, backups, customer information, employee information and business configurations.
 
 The application supports multiple independent business profiles, allowing one installation to manage several businesses while maintaining separation between their operational records.
 
@@ -104,7 +104,7 @@ MODE Handyman includes the following major systems:
 
 3. Application Architecture
 
-MODE Handyman is developed as a native Android application using Kotlin and Android's native user-interface and storage systems.
+MODE Handyman is developed as a native Android application using Kotlin and Android's native user-interface and storage systems first, then converted for Linux, Debian systems. It has an exe package for windows but there has been no real testing so it is not guaranteed to work. reach out to us if you find a bug or issue.
 
 The application does not require a Flutter engine, Dart runtime, embedded web application or browser-based business-management interface.
 
@@ -112,10 +112,10 @@ Technical Configuration
 
 Property| Configuration
 Application name| MODE Handyman
-Version name| 2.3.4
-Version code| 61
+Version name| 2.3.5
+Version code| 62
 Application ID| com.macleanofduartenterprises.modehandyman
-Programming language| Kotlin
+Programming language| Kotlin, Python, Debian
 User interface| Native Android Views and XML
 Primary database| SQLite
 Primary database schema| 241
@@ -134,7 +134,7 @@ Storage architecture| Local device storage
 Cloud account requirement| None
 Mandatory subscription| None implemented
 
-The application uses Android's native document-generation, file-selection, sharing, contact-selection, notification, camera and application-launching systems.
+The application uses the devices native document-generation, file-selection, sharing, contact-selection, notification, camera and application-launching systems.
 
 The release configuration enables code optimization, resource shrinking and application minification.
 
@@ -453,6 +453,8 @@ Users can select a contact from the Android device and populate the correspondin
 Android contact permission is requested when required for this functionality.
 
 Importing a VCF file does not require access to the device's entire contact database.
+
+Contacts can be uploaded from a VCS, or csv file on a computer. 
 
 Bulk Customer Importing
 
@@ -2690,7 +2692,7 @@ JUnit and JSON dependencies declared for unit testing are development dependenci
 
 ---
 
-71. Building from Source
+71. Building from Source For android
 
 Build Requirements
 
@@ -3074,3 +3076,29 @@ MODE Handyman 2.3.4
 Private, offline-first business management.
 
 Developed by Maclean Of Duart Enterprises Corp.
+<img width="1366" height="768" alt="1000054200" src="https://github.com/user-attachments/assets/ed79c613-24dd-45c7-98a4-0cc81537814c" />
+<img width="1366" height="768" alt="1000054201" src="https://github.com/user-attachments/assets/584cce36-c8a5-43dd-83ca-50aadac8bdd1" />
+<img width="1366" height="768" alt="1000054202" src="https://github.com/user-attachments/assets/3ed8b22d-1c2a-4e14-871b-5a37157d9b44" />
+<img width="1366" height="768" alt="1000054203" src="https://github.com/user-attachments/assets/bf6f7a8b-cfa7-49d1-8b2b-f93625455cb8" />
+<img width="1366" height="768" alt="1000054204" src="https://github.com/user-attachments/assets/3042bcc8-0bd4-49a0-8fe4-7b49e4f3424f" />
+<img width="1366" height="768" alt="1000054198" src="https://github.com/user-attachments/assets/3e667c50-1c58-483e-be41-793ff114b27d" />
+<img width="1366" height="768" alt="1000054199" src="https://github.com/user-attachments/assets/72a7e9d6-ae28-46b9-90cc-796a505c37de" />
+<img width="1366" height="768" alt="1000054160" src="https://github.com/user-attachments/assets/53c4b138-2f53-45be-9265-ac470a53ec16" />
+<img width="1366" height="768" alt="1000054161" src="https://github.com/user-attachments/assets/efc7f303-8333-4361-b27e-27c22ab2a6ea" />
+<img width="1366" height="768" alt="1000054163" src="https://github.com/user-attachments/assets/da4480cf-2888-4b7f-9c87-acab8306ad79" />
+<img width="1366" height="768" alt="1000054164" src="https://github.com/user-attachments/assets/89b2c3df-cb8d-4986-8e32-8e6b40dfac8c" />
+<img width="1366" height="768" alt="1000054165" src="https://github.com/user-attachments/assets/c9eb3f5e-60bd-423a-966a-87c64671c443" />
+<img width="1366" height="768" alt="1000054166" src="https://github.com/user-attachments/assets/0f2fba93-3e81-4d16-92c1-71a88e267d1b" />
+<img width="1366" height="768" alt="1000054167" src="https://github.com/user-attachments/assets/68a82d97-5f6e-4d79-a7bf-856f3ab753e3" />
+<img width="1366" height="768" alt="1000054168" src="https://github.com/user-attachments/assets/fe809563-2945-4faa-ada2-f4dbfdd0cd13" />
+<img width="1366" height="768" alt="1000054169" src="https://github.com/user-attachments/assets/d29f83ea-2230-4d7c-9ae4-22c99269cee7" />
+<img width="1366" height="768" alt="1000054170" src="https://github.com/user-attachments/assets/8f4084cf-7e3c-4c29-a5bf-a83c29a3aa6b" />
+<img width="1366" height="768" alt="1000054172" src="https://github.com/user-attachments/assets/d7ace271-bbaa-4738-ba62-008c868c8f5a" />
+<img width="1366" height="768" alt="1000054175" src="https://github.com/user-attachments/assets/8bed8bfa-3092-4cb7-9923-9d7428a3a3fc" />
+<img width="1366" height="768" alt="1000054177" src="https://github.com/user-attachments/assets/8ff2989e-fdd2-4b12-b41b-e26d69b16130" />
+<img width="1366" height="768" alt="1000054178" src="https://github.com/user-attachments/assets/c38dfc8c-86bc-4395-889d-41b0d24bc692" />
+<img width="1366" height="768" alt="1000054179" src="https://github.com/user-attachments/assets/f667713d-cca5-44dc-94ef-e08fa24315f6" />
+<img width="1366" height="768" alt="1000054181" src="https://github.com/user-attachments/assets/1713c3b8-d4f4-412e-9a68-1a545baea798" />
+<img width="1366" height="768" alt="1000054182" src="https://github.com/user-attachments/assets/596ce6cb-219c-4815-853e-f1d9244cc186" />
+<img width="1366" height="768" alt="1000054183" src="https://github.com/user-attachments/assets/3055143d-8d32-48f1-af45-196fa4d4a8af" />
+<img width="1366" height="768" alt="1000054184" src="https://github.com/user-attachments/assets/66edabf4-c8db-4a38-872e-a00a0882bb1b" />
